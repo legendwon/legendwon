@@ -12,4 +12,4 @@ Senior, Industrial Security, Chung-Ang University (Seoul).
 
 Also: [HTTP/2 CONNECT SSRF wargame](https://github.com/legendwon/Playing-with-HTTP-2-CONNECT) · [CAU e-Class MCP server](https://github.com/legendwon/cau-eclass-mcp) · [LightOn](https://github.com/seCAUrity/lighton) (2nd place, ASCII-THON) · GeoServer CVE-2023-25157 reproduction ([PR to kr-vulhub](https://github.com/gunh0/kr-vulhub/pull/289))
 
-[Portfolio (Korean)](https://cho-study.notion.site/1dd0d2ff761780499de1f1820cb1e078) · [Blog](https://www.securious.co.kr) · [LinkedIn](https://www.linkedin.com/in/seongwon-cho-legend-won-649584312/)
+[Portfolio (Korean)](https://cho-study.notion.site/1dd0d2ff761780499de1f1820cb1e078) · [Blog](https://www.securious.co.kr) · [LinkedIn](https://www.linkedin.com/in/legendwon/)
